@@ -1,0 +1,43 @@
+{
+  "tasks": {
+    "1036685182893310072": [
+      {
+        "description": "find any way to keep the bot on 24/7",
+        "assigned_by": 1036685182893310072,
+        "assigned_at": "2026-01-28T20:07:58.666124",
+        "completed": true,
+        "completed_at": "2026-01-28T20:26:15.735579"
+      },
+      {
+        "description": "find a way to keep the server on 24/7",
+        "assigned_by": 1036685182893310072,
+        "assigned_at": "2026-01-28T20:26:52.251534",
+        "completed": true,
+        "completed_at": "2026-01-29T17:17:22.477548"
+      }
+    ],
+    "741680184943575092": [
+      {
+        "description": "MAKE THE FUCKING MAP",
+        "assigned_by": 1036685182893310072,
+        "assigned_at": "2026-01-28T20:25:07.740724",
+        "completed": false
+      }
+    ]
+  },
+  "weekly_hours": {},
+  "session_history": [
+    {
+      "user_id": 1036685182893310072,
+      "clock_in": "2026-01-29T16:55:02.560753",
+      "clock_out": "2026-01-29T16:55:15.004379",
+      "duration_seconds": 12
+    },
+    {
+      "user_id": 1036685182893310072,
+      "clock_in": "2026-01-29T17:00:27.414418",
+      "clock_out": "2026-01-29T17:00:31.570635",
+      "duration_seconds": 4
+    }
+  ]
+}
